@@ -1,0 +1,12 @@
+{
+  "name": "solana-liquidity-copilot",
+  "version": "0.1.0",
+  "description": "Progressively-loaded Solana AI Kit skill for Jupiter routing and Meteora DLMM liquidity strategy.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/structure.test.js && node tests/markdown-links.test.js && node tests/skill-routing.test.js",
+    "lint:markdown": "node tests/markdown-links.test.js"
+  },
+  "devDependencies": {}
+}
